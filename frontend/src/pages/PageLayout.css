@@ -1,0 +1,234 @@
+.page-container {
+    min-height: 100vh;
+    background: #f5f7fb;
+    padding: 35px;
+    box-sizing: border-box;
+  }
+  
+  .page-header {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 28px;
+  }
+  
+  .back-button {
+    width: 44px;
+    height: 44px;
+    border: 1px solid #dbe3ef;
+    border-radius: 10px;
+    background: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    color: #0f172a;
+  }
+  
+  .back-button:hover {
+    background: #f1f5f9;
+  }
+  
+  .page-title-section h1 {
+    margin: 0;
+    font-size: 30px;
+    color: #0f172a;
+  }
+  
+  .page-title-section p {
+    margin: 6px 0 0;
+    color: #64748b;
+    font-size: 14px;
+  }
+  
+  .page-error {
+    background: #fff1f2;
+    border: 1px solid #fecdd3;
+    color: #dc2626;
+    padding: 14px 16px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+  }
+  
+  .page-card {
+    background: white;
+    border: 1px solid #e2e8f0;
+    border-radius: 14px;
+    padding: 24px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 8px rgba(15, 23, 42, 0.03);
+  }
+  
+  .employee-info {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+  }
+  
+  .info-item span {
+    display: block;
+    color: #94a3b8;
+    font-size: 12px;
+    margin-bottom: 6px;
+  }
+  
+  .info-item strong {
+    color: #0f172a;
+    font-size: 15px;
+  }
+  
+  .stats-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+    margin-bottom: 22px;
+  }
+  
+  .stat-card {
+    background: white;
+    border: 1px solid #e2e8f0;
+    border-radius: 14px;
+    padding: 22px;
+  }
+  
+  .stat-icon {
+    width: 42px;
+    height: 42px;
+    border-radius: 10px;
+    background: #eff6ff;
+    color: #2563eb;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 15px;
+  }
+  
+  .stat-label {
+    color: #64748b;
+    font-size: 13px;
+  }
+  
+  .stat-value {
+    color: #0f172a;
+    font-size: 27px;
+    font-weight: 700;
+    margin-top: 7px;
+  }
+  
+  .table-wrapper {
+    background: white;
+    border: 1px solid #e2e8f0;
+    border-radius: 14px;
+    overflow: hidden;
+  }
+  
+  .data-table {
+    width: 100%;
+    border-collapse: collapse;
+  }
+  
+  .data-table th {
+    background: #f8fafc;
+    color: #475569;
+    font-size: 13px;
+    text-align: left;
+    padding: 16px;
+  }
+  
+  .data-table td {
+    padding: 16px;
+    border-top: 1px solid #e2e8f0;
+    color: #334155;
+    font-size: 14px;
+  }
+  
+  .status-badge {
+    display: inline-flex;
+    padding: 6px 11px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+  }
+  
+  .status-pending {
+    background: #fef3c7;
+    color: #d97706;
+  }
+  
+  .status-approved {
+    background: #dcfce7;
+    color: #16a34a;
+  }
+  
+  .status-rejected {
+    background: #fee2e2;
+    color: #dc2626;
+  }
+  
+  .status-cancelled {
+    background: #f1f5f9;
+    color: #64748b;
+  }
+  
+  .empty-state {
+    background: white;
+    border: 1px solid #e2e8f0;
+    border-radius: 14px;
+    padding: 70px 20px;
+    text-align: center;
+    color: #64748b;
+  }
+  
+  .empty-state-icon {
+    width: 55px;
+    height: 55px;
+    margin: 0 auto 15px;
+    border-radius: 50%;
+    background: #eff6ff;
+    color: #64748b;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  .refresh-button {
+    border: 1px solid #dbe3ef;
+    background: white;
+    padding: 9px 15px;
+    border-radius: 8px;
+    cursor: pointer;
+    color: #334155;
+  }
+  
+  .refresh-button:hover {
+    background: #f8fafc;
+  }
+  
+  @media (max-width: 900px) {
+    .stats-grid {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  
+    .employee-info {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+  
+  @media (max-width: 600px) {
+    .page-container {
+      padding: 20px;
+    }
+  
+    .stats-grid,
+    .employee-info {
+      grid-template-columns: 1fr;
+    }
+  
+    .page-title-section h1 {
+      font-size: 24px;
+    }
+  
+    .table-wrapper {
+      overflow-x: auto;
+    }
+  }

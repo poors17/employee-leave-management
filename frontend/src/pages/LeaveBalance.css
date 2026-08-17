@@ -1,0 +1,703 @@
+/* =========================================
+   LEAVE BALANCE PAGE
+========================================= */
+
+.leave-balance-page {
+    min-height: 100vh;
+    background: #f4f7fb;
+    padding: 32px 36px 50px;
+    color: #0f172a;
+    box-sizing: border-box;
+  }
+  
+  
+  /* =========================================
+     PAGE HEADER
+  ========================================= */
+  
+  .leave-balance-page .page-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 24px;
+  }
+  
+  .leave-balance-page .page-header h1 {
+    margin: 0;
+    font-size: 30px;
+    font-weight: 700;
+    color: #071b41;
+  }
+  
+  .leave-balance-page .page-header p {
+    margin: 7px 0 0;
+    color: #64748b;
+    font-size: 14px;
+  }
+  
+  
+  /* =========================================
+     REFRESH BUTTON
+  ========================================= */
+  
+  .leave-balance-page .refresh-button {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  
+    padding: 10px 18px;
+  
+    background: #ffffff;
+    color: #2563eb;
+  
+    border: 1px solid #d6e1f0;
+    border-radius: 10px;
+  
+    font-size: 14px;
+    font-weight: 500;
+  
+    cursor: pointer;
+    transition: 0.2s ease;
+  }
+  
+  .leave-balance-page .refresh-button:hover {
+    background: #eff6ff;
+    border-color: #2563eb;
+  }
+  
+  
+  /* =========================================
+     EMPLOYEE INFO CARD
+  ========================================= */
+  
+  .leave-balance-page .employee-info-card {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+  
+    padding: 25px 28px;
+  
+    margin-bottom: 22px;
+  
+    color: white;
+  
+    background: linear-gradient(
+      135deg,
+      #172554,
+      #2563eb
+    );
+  
+    border-radius: 16px;
+  
+    box-shadow:
+      0 10px 25px rgba(37, 99, 235, 0.15);
+  }
+  
+  .leave-balance-page .employee-avatar {
+    width: 62px;
+    height: 62px;
+  
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  
+    border-radius: 50%;
+  
+    background: rgba(255, 255, 255, 0.16);
+  
+    font-size: 24px;
+    font-weight: 700;
+  }
+  
+  .leave-balance-page .employee-info-card h3 {
+    margin: 0 0 6px;
+  
+    font-size: 22px;
+    font-weight: 700;
+  }
+  
+  .leave-balance-page .employee-info-card p {
+    margin: 0;
+  
+    color: rgba(255, 255, 255, 0.8);
+  
+    font-size: 14px;
+  }
+  
+  
+  /* =========================================
+     SUMMARY CARDS
+  ========================================= */
+  
+  .leave-balance-page .balance-summary {
+    display: grid;
+  
+    grid-template-columns:
+      repeat(4, minmax(0, 1fr));
+  
+    gap: 18px;
+  
+    margin-bottom: 22px;
+  }
+  
+  .leave-balance-page .balance-summary-card {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+  
+    min-height: 105px;
+  
+    padding: 20px;
+  
+    background: #ffffff;
+  
+    border: 1px solid #dce5f0;
+    border-radius: 14px;
+  
+    box-shadow:
+      0 4px 12px rgba(15, 23, 42, 0.04);
+  }
+  
+  .leave-balance-page .summary-icon {
+    width: 48px;
+    height: 48px;
+  
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  
+    flex-shrink: 0;
+  
+    border-radius: 12px;
+  }
+  
+  .leave-balance-page .summary-icon.blue {
+    background: #e8f1ff;
+    color: #2563eb;
+  }
+  
+  .leave-balance-page .summary-icon.purple {
+    background: #f1eaff;
+    color: #7c3aed;
+  }
+  
+  .leave-balance-page .summary-icon.green {
+    background: #e9f9ef;
+    color: #16a34a;
+  }
+  
+  .leave-balance-page .summary-icon.orange {
+    background: #fff3e5;
+    color: #f97316;
+  }
+  
+  .leave-balance-page .balance-summary-card span {
+    display: block;
+  
+    margin-bottom: 4px;
+  
+    color: #64748b;
+  
+    font-size: 13px;
+  }
+  
+  .leave-balance-page .balance-summary-card strong {
+    display: inline-block;
+  
+    color: #0f172a;
+  
+    font-size: 25px;
+    font-weight: 700;
+  
+    margin-right: 5px;
+  }
+  
+  .leave-balance-page .balance-summary-card small {
+    color: #94a3b8;
+    font-size: 12px;
+  }
+  
+  
+  /* =========================================
+     SECTION TITLE
+  ========================================= */
+  
+  .leave-balance-page .section-title {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  
+    margin-bottom: 20px;
+  }
+  
+  .leave-balance-page .section-title h2 {
+    margin: 0;
+  
+    color: #0f172a;
+  
+    font-size: 20px;
+    font-weight: 700;
+  }
+  
+  .leave-balance-page .section-title p {
+    margin: 5px 0 0;
+  
+    color: #64748b;
+  
+    font-size: 13px;
+  }
+  
+  
+  /* =========================================
+     OVERALL PROGRESS CARD
+  ========================================= */
+  
+  .leave-balance-page .balance-progress-card {
+    background: #ffffff;
+  
+    border: 1px solid #dce5f0;
+    border-radius: 14px;
+  
+    padding: 24px 26px;
+  
+    margin-bottom: 22px;
+  
+    box-shadow:
+      0 4px 12px rgba(15, 23, 42, 0.04);
+  }
+  
+  .leave-balance-page .section-title > strong {
+    color: #2563eb;
+  
+    font-size: 26px;
+  }
+  
+  
+  /* =========================================
+     PROGRESS BAR
+  ========================================= */
+  
+  .leave-balance-page .progress-track {
+    width: 100%;
+    height: 11px;
+  
+    margin-top: 10px;
+  
+    overflow: hidden;
+  
+    background: #e8eef7;
+  
+    border-radius: 20px;
+  }
+  
+  .leave-balance-page .progress-fill {
+    height: 100%;
+  
+    background: linear-gradient(
+      90deg,
+      #2563eb,
+      #4f7df3
+    );
+  
+    border-radius: 20px;
+  
+    transition: width 0.4s ease;
+  }
+  
+  .leave-balance-page .progress-labels {
+    display: flex;
+    justify-content: space-between;
+  
+    margin-top: 10px;
+  
+    color: #64748b;
+  
+    font-size: 12px;
+  }
+  
+  
+  /* =========================================
+     LEAVE TABLE CARD
+  ========================================= */
+  
+  .leave-balance-page .leave-table-card {
+    background: #ffffff;
+  
+    border: 1px solid #dce5f0;
+    border-radius: 14px;
+  
+    overflow: hidden;
+  
+    box-shadow:
+      0 4px 12px rgba(15, 23, 42, 0.04);
+  }
+  
+  .leave-balance-page .leave-table-card .section-title {
+    padding: 24px 26px 18px;
+  
+    margin: 0;
+  }
+  
+  
+  /* =========================================
+     TABLE
+  ========================================= */
+  
+  .leave-balance-page .leave-table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+  }
+  
+  .leave-balance-page table {
+    width: 100%;
+  
+    border-collapse: collapse;
+  
+    font-size: 14px;
+  }
+  
+  .leave-balance-page thead {
+    background: #f7f9fc;
+  }
+  
+  .leave-balance-page th {
+    padding: 15px 20px;
+  
+    text-align: left;
+  
+    color: #64748b;
+  
+    font-size: 12px;
+    font-weight: 600;
+  
+    border-top: 1px solid #e5eaf1;
+    border-bottom: 1px solid #e5eaf1;
+  }
+  
+  .leave-balance-page td {
+    padding: 17px 20px;
+  
+    color: #334155;
+  
+    border-bottom: 1px solid #edf1f5;
+  }
+  
+  .leave-balance-page tbody tr {
+    transition: background 0.2s ease;
+  }
+  
+  .leave-balance-page tbody tr:hover {
+    background: #f8fbff;
+  }
+  
+  .leave-balance-page tbody tr:last-child td {
+    border-bottom: none;
+  }
+  
+  
+  /* =========================================
+     LEAVE NAME
+  ========================================= */
+  
+  .leave-balance-page .leave-name {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  
+  .leave-balance-page .leave-type-icon {
+    width: 38px;
+    height: 38px;
+  
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  
+    background: #eaf2ff;
+  
+    color: #2563eb;
+  
+    border-radius: 10px;
+  }
+  
+  .leave-balance-page .leave-name strong {
+    display: block;
+  
+    color: #0f172a;
+  
+    font-size: 14px;
+  }
+  
+  .leave-balance-page .leave-name small {
+    display: block;
+  
+    margin-top: 3px;
+  
+    color: #94a3b8;
+  
+    font-size: 11px;
+  }
+  
+  
+  /* =========================================
+     TABLE NUMBERS
+  ========================================= */
+  
+  .leave-balance-page td > strong {
+    color: #0f172a;
+  
+    font-size: 15px;
+  }
+  
+  .leave-balance-page td > span {
+    color: #64748b;
+  
+    font-size: 12px;
+  }
+  
+  
+  /* =========================================
+     REMAINING BADGE
+  ========================================= */
+  
+  .leave-balance-page .remaining-badge {
+    display: inline-flex;
+  
+    align-items: center;
+  
+    padding: 6px 10px;
+  
+    background: #eaf8ef;
+  
+    color: #15803d;
+  
+    border-radius: 20px;
+  
+    font-size: 12px;
+    font-weight: 600;
+  }
+  
+  .leave-balance-page .zero-badge {
+    display: inline-flex;
+  
+    align-items: center;
+  
+    padding: 6px 10px;
+  
+    background: #fff0f0;
+  
+    color: #dc2626;
+  
+    border-radius: 20px;
+  
+    font-size: 12px;
+    font-weight: 600;
+  }
+  
+  
+  /* =========================================
+     TABLE PROGRESS
+  ========================================= */
+  
+  .leave-balance-page .table-progress {
+    display: flex;
+  
+    align-items: center;
+  
+    gap: 10px;
+  
+    min-width: 130px;
+  }
+  
+  .leave-balance-page .table-progress-track {
+    width: 90px;
+    height: 7px;
+  
+    overflow: hidden;
+  
+    background: #e8eef7;
+  
+    border-radius: 20px;
+  }
+  
+  .leave-balance-page .table-progress-fill {
+    height: 100%;
+  
+    background: #2563eb;
+  
+    border-radius: 20px;
+  }
+  
+  .leave-balance-page .table-progress span {
+    color: #475569;
+  
+    font-size: 12px;
+    font-weight: 600;
+  }
+  
+  
+  /* =========================================
+     EMPTY STATE
+  ========================================= */
+  
+  .leave-balance-page .empty-state {
+    padding: 70px 20px;
+  
+    text-align: center;
+  
+    color: #94a3b8;
+  }
+  
+  .leave-balance-page .empty-state svg {
+    margin-bottom: 10px;
+  
+    color: #94a3b8;
+  }
+  
+  .leave-balance-page .empty-state h3 {
+    margin: 5px 0;
+  
+    color: #334155;
+  
+    font-size: 17px;
+  }
+  
+  .leave-balance-page .empty-state p {
+    margin: 5px 0;
+  
+    color: #64748b;
+  
+    font-size: 13px;
+  }
+  
+  
+  /* =========================================
+     LOADING
+  ========================================= */
+  
+  .leave-balance-page .page-loading,
+  .page-loading {
+    min-height: 70vh;
+  
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  
+    gap: 10px;
+  
+    color: #2563eb;
+  
+    font-size: 14px;
+  }
+  
+  .leave-balance-page .spin,
+  .spin {
+    animation: leaveBalanceSpin 1s linear infinite;
+  }
+  
+  @keyframes leaveBalanceSpin {
+    from {
+      transform: rotate(0deg);
+    }
+  
+    to {
+      transform: rotate(360deg);
+    }
+  }
+  
+  
+  /* =========================================
+     ERROR
+  ========================================= */
+  
+  .leave-balance-page .page-error,
+  .page-error {
+    min-height: 70vh;
+  
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  
+    text-align: center;
+  
+    color: #dc2626;
+  }
+  
+  .leave-balance-page .page-error h2,
+  .page-error h2 {
+    margin: 10px 0 5px;
+  
+    color: #0f172a;
+  }
+  
+  .leave-balance-page .page-error p,
+  .page-error p {
+    color: #64748b;
+  }
+  
+  .leave-balance-page .retry-button {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+  
+    padding: 10px 16px;
+  
+    border: none;
+    border-radius: 8px;
+  
+    background: #2563eb;
+    color: white;
+  
+    cursor: pointer;
+  }
+  
+  .leave-balance-page .retry-button:hover {
+    background: #1d4ed8;
+  }
+  
+  
+  /* =========================================
+     RESPONSIVE
+  ========================================= */
+  
+  @media (max-width: 1100px) {
+    .leave-balance-page .balance-summary {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+  
+  @media (max-width: 700px) {
+    .leave-balance-page {
+      padding: 22px 16px 40px;
+    }
+  
+    .leave-balance-page .page-header {
+      flex-direction: column;
+      gap: 15px;
+    }
+  
+    .leave-balance-page .employee-info-card {
+      padding: 20px;
+    }
+  
+    .leave-balance-page .balance-summary {
+      grid-template-columns: 1fr;
+    }
+  
+    .leave-balance-page .page-header h1 {
+      font-size: 25px;
+    }
+  
+    .leave-balance-page .employee-info-card h3 {
+      font-size: 19px;
+    }
+  
+    .leave-balance-page .balance-progress-card {
+      padding: 20px;
+    }
+  
+    .leave-balance-page .section-title {
+      align-items: flex-start;
+    }
+  }
